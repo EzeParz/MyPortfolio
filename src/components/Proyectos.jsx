@@ -59,7 +59,7 @@ function Proyectos() {
           </a>
           <div>
             <h3>Ofiuko SRL</h3>
-            <p>Sitio web para una empresa de electromedicina. Aun en proceso...</p>
+            <p>Sitio web para empresa de electromedicina. Aun en proceso...</p>
             <span className='etiTec'>HTML - CSS - JS</span>
             <div className='accionesProyecto'>
               <a className="accionDemo" href="https://new-ofiuko.vercel.app/" target="_blank" rel="noopener noreferrer">
