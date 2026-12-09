@@ -58,7 +58,7 @@ function Proyectos() {
             <span aria-hidden="true">Ver proyecto</span>
           </a>
           <div>
-            <h3>Ofiuko</h3>
+            <h3>Ofiuko SRL</h3>
             <p>Sitio web para una empresa de electromedicina. Aun en proceso...</p>
             <span className='etiTec'>HTML - CSS - JS</span>
             <div className='accionesProyecto'>
