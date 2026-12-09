@@ -14,14 +14,16 @@ function SobreMi() {
         <div className="panelPortfolio presentacionPortfolio">
           <h3>Hola, soy Ezequiel</h3>
           <p>
-            Soy desarrollador Front-End Jr. y aprendo haciendo. Con MangaZeco pude juntar
-            dos cosas que disfruto, el manga y el desarrollo web. Con TuttoQui me metí
-            en un desafío distinto y armé una tienda con carrito y gestión de productos.
+            Soy de Lanús y me gusta aprender haciendo. MangaZeco nació de mis ganas
+            de armar un sitio donde pudiera explorar mangas. Con TuttoQui me propuse
+            un desafío distinto: hacer una tienda con carrito y un panel para gestionar
+            los productos.
           </p>
           <p>
-            Me gusta esa parte en la que una idea empieza a tomar forma en la pantalla.
-            Estoy buscando mi primera oportunidad en front-end para seguir aprendiendo
-            y construir en equipo.
+            En mi trabajo administrativo aprendí a organizar información, prestar
+            atención a los detalles y coordinar con otras personas. Hoy busco mi primera
+            oportunidad como desarrollador Front-End Jr., donde pueda aportar esa forma
+            de trabajar y seguir aprendiendo en equipo.
           </p>
         </div>
         <div className="panelPortfolio">
