@@ -1,9 +1,9 @@
 const cursos = [
-  { nombre: 'React JS', institucion: 'Talento Tech', certificado: null },
-  { nombre: 'Desarrollo de Videojuegos en Unity 2D', institucion: 'Talento Tech', certificado: null },
-  { nombre: 'WordPress', institucion: 'CoderHouse', certificado: null },
-  { nombre: 'JavaScript', institucion: 'CoderHouse', certificado: null },
-  { nombre: 'Desarrollo Web', institucion: 'CoderHouse', certificado: null },
+  { nombre: 'React JS', institucion: 'Talento Tech', certificado: 'certificados/React.pdf'},
+  { nombre: 'Desarrollo de Videojuegos en Unity 2D', institucion: 'Talento Tech', certificado: 'certificados/Unity.pdf' },
+  { nombre: 'WordPress', institucion: 'CoderHouse', certificado: 'certificados/Wordpress.pdf' },
+  { nombre: 'JavaScript', institucion: 'CoderHouse', certificado: 'certificados/Javascript.pdf' },
+  { nombre: 'Desarrollo Web', institucion: 'CoderHouse', certificado: 'certificados/Desarrolloweb.pdf' },
 ]
 
 function SobreMi() {
