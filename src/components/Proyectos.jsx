@@ -19,7 +19,7 @@ function Proyectos() {
             <span className='etiTec'>HTML - CSS - JS - React - Firebase</span>
             <div className='accionesProyecto'>
               <a className="accionDemo" href="https://tutto-qui.vercel.app/" target="_blank" rel="noopener noreferrer">
-                Demo
+                Sitio Web
                 <i className="bi bi-box-arrow-up-right" aria-hidden="true" />
               </a>
               <a href="https://github.com/EzeParz/TuttoQui" target="_blank" rel="noopener noreferrer">
@@ -41,7 +41,7 @@ function Proyectos() {
             <span className='etiTec'>HTML - CSS - JS - Bootstrap</span>
             <div className='accionesProyecto'>
               <a className="accionDemo" href="https://mangas-red.vercel.app/" target="_blank" rel="noopener noreferrer">
-                Demo
+                Sitio Web
                 <i className="bi bi-box-arrow-up-right" aria-hidden="true" />
               </a>
               <a href="https://github.com/EzeParz/Mangas" target="_blank" rel="noopener noreferrer">
@@ -63,7 +63,7 @@ function Proyectos() {
             <span className='etiTec'>HTML - CSS - JS</span>
             <div className='accionesProyecto'>
               <a className="accionDemo" href="https://new-ofiuko.vercel.app/" target="_blank" rel="noopener noreferrer">
-                Demo
+                Sitio Web
                 <i className="bi bi-box-arrow-up-right" aria-hidden="true" />
               </a>
             </div>

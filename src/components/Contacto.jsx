@@ -1,13 +1,17 @@
 function Contacto() {
   return (
     <section id="contacto" className="seccionPortfolio" aria-labelledby="titulo-contacto">
-      <div className="panelPortfolio">
+      <div className="panelPortfolio contactoPanel">
         <h2 id="titulo-contacto" className="tituloSeccionPortfolio">Contacto</h2>
-        <p>¿Tenés un proyecto o una oportunidad? Me encantaría conversar.</p>
+        <p>¿Tenés un proyecto en mente o querés charlar sobre una oportunidad? Dale, Charlemos.</p>
         <div className="buttonHeader contactoAcciones">
           <a className="buttonProyectos" href="mailto:parzialeezequiel@gmail.com">
             <i className="bi bi-envelope" aria-hidden="true" />
-            Enviar correo
+            Correo
+          </a>
+          <a className="buttonCv" href="https://wa.me/5491130573900" target="_blank" rel="noopener noreferrer">
+            <i className="bi bi-whatsapp" aria-hidden="true" />
+            WhatsApp
           </a>
           <a className="buttonCv" href="https://www.linkedin.com/in/ezequiel-parziale-400238b2/" target="_blank" rel="noopener noreferrer">
             <i className="bi bi-linkedin" aria-hidden="true" />

@@ -6,6 +6,7 @@ import {
   SiGithub,
   SiHtml5,
   SiJavascript,
+  SiReact,
   SiUnity,
   SiWordpress,
 } from 'react-icons/si'
@@ -16,6 +17,7 @@ const tecnologias = [
   { nombre: 'HTML', Icono: SiHtml5, color: '#f06529' },
   { nombre: 'CSS', Icono: SiCss, color: '#a487f4' },
   { nombre: 'JavaScript', Icono: SiJavascript, color: '#f7df1e' },
+  { nombre: 'React', Icono: SiReact, color: '#61dafb' },
   { nombre: 'Firebase', Icono: SiFirebase, color: '#ffca28', mostrarNombre: true },
   { nombre: 'APIs REST', Icono: TbApi, color: 'var(--acento)', mostrarNombre: true },
   { nombre: 'Bootstrap', Icono: SiBootstrap, color: '#af84ff' },
@@ -28,7 +30,7 @@ const tecnologias = [
 
 function Tecnologias() {
   return (
-    <section className="franjaTecnologias" aria-labelledby="titulo-tecnologias">
+    <section id='proyectos' className="franjaTecnologias" aria-labelledby="titulo-tecnologias">
       <div className="franjaTecnologiasContenido">
 
         <ul>

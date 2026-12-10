@@ -1,11 +1,12 @@
 :root {
     color-scheme: dark;
-    --fondo: #11151b;
-    --superficie: #1b222b;
-    --texto: #f4f7fa;
-    --texto-secundario: #b6c0ca;
+    --fondo: #12111A;
+    --superficie: #1E1B29;
+    --texto: #F5F2FA;
+    --texto-secundario: #BDB6CA;
     --acento: #63d9c6;
-    --borde: #343d49;
+    --lavanda: #B898FF;
+    --borde: #3C354D;
     --fuente-principal: "Segoe UI", system-ui, sans-serif;
     --fuente-mono: Consolas, "Courier New", monospace;
     --ancho-contenido: 74rem;
@@ -245,7 +246,7 @@ body {
     content: "";
     width: clamp(1rem, 5vw, 4rem);
     height: 1px;
-    background-color: var(--acento);
+    background-color: var(--lavanda);
 }
 
 .franjaTecnologiasContenido ul {
@@ -304,6 +305,11 @@ body {
     border: 1px solid var(--borde);
     border-radius: 0.875rem;
     background-color: var(--superficie);
+    transition: border-color 180ms ease;
+}
+
+.containerProyectos2:hover {
+    border-color: var(--lavanda);
 }
 
 .capturaProyecto {
@@ -326,7 +332,7 @@ body {
     inset: 0;
     display: grid;
     place-items: center;
-    background-color: rgb(17 21 27 / 65%);
+    background-color: rgb(18 17 26 / 65%);
     color: var(--texto);
     font-weight: 600;
     opacity: 0;
@@ -379,15 +385,8 @@ body {
     .containerHeader {
         grid-template-columns: minmax(0, 1fr);
     }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .containerNav ul a,
-    .capturaProyecto img,
-    .capturaProyecto > span,
-    .accionesProyecto a,
-    .buttonHeader :is(button, a) {
-        transition: none;
+    .descriptionPerfil{
+        align-items: center;
     }
 }
 
@@ -416,7 +415,7 @@ body {
     height: 3px;
     margin-top: 0.5rem;
     border-radius: 1rem;
-    background-color: var(--acento);
+    background-color: var(--lavanda);
 }
 
 .sobreMiContenido {
@@ -430,6 +429,11 @@ body {
     border: 1px solid var(--borde);
     border-radius: 0.875rem;
     background-color: var(--superficie);
+    transition: border-color 180ms ease;
+}
+
+.containerProyectos2:hover {
+    border-color: var(--lavanda);
 }
 
 .panelPortfolio h3 {
@@ -491,6 +495,16 @@ body {
     opacity: 0.75;
 }
 
+.contactoPanel {
+    padding: clamp(1.25rem, 4vw, 2.75rem);
+    border-color: rgb(99 217 198 / 35%);
+    background: linear-gradient(135deg, rgb(99 217 198 / 10%), transparent 65%), var(--superficie);
+}
+
+.contactoPanel p {
+    max-width: 48ch;
+}
+
 .contactoAcciones {
     margin-top: 1.25rem;
 }
@@ -506,13 +520,28 @@ body {
     color: var(--texto-secundario);
 }
 
-.footerPortfolio a {
+.volverArriba {
+    display: inline-grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border: 1px solid var(--borde);
+    border-radius: 0.625rem;
+    background-color: var(--superficie);
     color: var(--acento);
     text-decoration: none;
+    transition: background-color 180ms ease, color 180ms ease;
 }
 
-.footerPortfolio a:hover {
-    text-decoration: underline;
+.volverArriba:hover,
+.volverArriba:focus-visible {
+    background-color: var(--acento);
+    color: var(--fondo);
+}
+
+.volverArriba:focus-visible {
+    outline: 2px solid var(--acento);
+    outline-offset: 3px;
 }
 
 @media (max-width: 720px) {

@@ -1,6 +1,6 @@
 const cursos = [
-  { nombre: 'React JS', institucion: 'Talento Tech', certificado: 'certificados/React.pdf'},
-  { nombre: 'Desarrollo de Videojuegos en Unity 2D', institucion: 'Talento Tech', certificado: 'certificados/Unity.pdf' },
+  { nombre: 'React JS', institucion: 'Talento Tech', certificado: 'certificados/React.pdf' },
+  { nombre: 'Unity 2D', institucion: 'Talento Tech', certificado: 'certificados/Unity.pdf' },
   { nombre: 'WordPress', institucion: 'CoderHouse', certificado: 'certificados/Wordpress.pdf' },
   { nombre: 'JavaScript', institucion: 'CoderHouse', certificado: 'certificados/Javascript.pdf' },
   { nombre: 'Desarrollo Web', institucion: 'CoderHouse', certificado: 'certificados/Desarrolloweb.pdf' },
@@ -12,18 +12,15 @@ function SobreMi() {
       <h2 id="titulo-sobremi" className="tituloSeccionPortfolio">Sobre mí</h2>
       <div className="sobreMiContenido">
         <div className="panelPortfolio presentacionPortfolio">
-          <h3>Hola, soy Ezequiel</h3>
+          <h3>Hola, soy Eze</h3>
           <p>
-            Soy de Lanús y me gusta aprender haciendo. MangaZeco nació de mis ganas
-            de armar un sitio donde pudiera explorar mangas. Con TuttoQui me propuse
-            un desafío distinto: hacer una tienda con carrito y un panel para gestionar
-            los productos.
+            ¿Te cuento algunas cosas sobre mi?
           </p>
           <p>
-            En mi trabajo administrativo aprendí a organizar información, prestar
-            atención a los detalles y coordinar con otras personas. Hoy busco mi primera
-            oportunidad como desarrollador Front-End Jr., donde pueda aportar esa forma
-            de trabajar y seguir aprendiendo en equipo.
+            Soy un fanático de los Mangas, Pelis y Series, un papa perruno que disfruta compartir tiempo con su bebe, se llama Luna por si te lo preguntabas... 😂😂😂
+          </p>
+          <p>
+            Pero también soy alguien que disfruta aprender sobre tecnología, sobre nuevas habilidades. Por eso me entusiasma la idea de sumarme a un equipo, compartir conocimientos y mejorar dia a dia.
           </p>
         </div>
         <div className="panelPortfolio">

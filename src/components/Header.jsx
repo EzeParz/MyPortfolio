@@ -22,10 +22,10 @@ function Header() {
         <div className='tecnologiasPrincipales'>
           <h3>HTML | CSS | JS | React | Firebase</h3>
           <div className='buttonHeader'>
-            <button type="button" className="buttonProyectos">
+            <a className="buttonProyectos" href='#proyectos'>
               Ver Proyectos 
               <i className="bi bi-briefcase"></i>
-              </button>
+              </a>
             <a className="buttonCv" href={import.meta.env.BASE_URL + 'Cv-Front-End.pdf'} target="_blank" rel="noopener noreferrer">
               Ver Cv
               <i className="bi bi-box-arrow-up-right" aria-hidden="true" />
