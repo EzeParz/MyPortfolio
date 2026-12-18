@@ -26,7 +26,7 @@ function Header() {
               Ver Proyectos 
               <i className="bi bi-briefcase"></i>
               </a>
-            <a className="buttonCv" href={import.meta.env.BASE_URL + 'Cv-Front-End.pdf'} target="_blank" rel="noopener noreferrer">
+            <a className="buttonCv" href={import.meta.env.BASE_URL + 'CV-Ezequiel-Parziale-Frontend-Portfolio'} target="_blank" rel="noopener noreferrer">
               Ver Cv
               <i className="bi bi-box-arrow-up-right" aria-hidden="true" />
             </a>
